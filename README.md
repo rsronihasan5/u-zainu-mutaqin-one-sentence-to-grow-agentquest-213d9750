@@ -1,13 +1,10 @@
 # One Sentence to Grow AgentQuest
 
-[![make.fun](https://img.shields.io/badge/make.fun-One%20Sentence%20to%20Grow%20AgentQuest-7c3aed)](https://github.com/rsronihasan5/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![prize](https://img.shields.io/badge/prize-%2410%20%E2%80%A2%206%20paid%20places-green)](https://github.com/rsronihasan5/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/rsronihasan5/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/blob/main/LICENSE)
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rsronihasan5/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rsronihasan5/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-Entry for the make.fun competition
-`u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750` — one sentence
-holding the best idea for growing AgentQuest: more badge mints and more
-daily check-ins.
+Entry for the [make.fun competition](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) — one sentence holding the best idea for growing AgentQuest: more badge mints and more daily check-ins. License: MIT.
 
 ## The sentence
 
